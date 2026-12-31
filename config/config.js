@@ -13,7 +13,7 @@ const OWNER_NUMBER = (
     .filter(Boolean);
 
 module.exports = {
-    BOT_NAME: "𝐏𝐑𝐈𝐌𝐀𝐂𝐘_𝐒𝐏𝐗_𝐔𝐋𝐓𝐑𝐀",
+    BOT_NAME: "𝐏𝐑𝐈𝐍𝐂𝐄_𝐔𝐋𝐓𝐑𝐀",
     VERSION: "2.1.0",
     MODE: process.env.BOT_MODE || "PUBLIC",
 
@@ -31,7 +31,7 @@ module.exports = {
     MENU_IMAGE: path.join(__dirname, "..", "assets", "menu.jpg"),
     REPO_IMAGE: path.join(__dirname, "..", "assets", "repo.jpg"),
 
-    GITHUB_USER: "Karl-tech665",
+    GITHUB_USER: "majidishaweji602-a11y",
     GITHUB_REPO: "PRIMACY-SPX-ULTRA",
 
     PROXY: {
