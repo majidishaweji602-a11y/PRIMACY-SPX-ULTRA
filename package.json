@@ -1,7 +1,7 @@
 {
-  "name": "primacy-spx-ultra",
+  "name": "prince-ultra",
   "version": "2.1.0",
-  "description": "PRIMACY SPX ULTRA - Multi-Session WhatsApp Bot",
+  "description": "𝐏𝐑𝐈𝐍𝐂𝐄 𝐔𝐋𝐓𝐑𝐀 - Multi-Session WhatsApp Bot",
   "main": "index.js",
   "type": "commonjs",
   "scripts": {
