@@ -1,6 +1,6 @@
 {
-  "name": "PRIMACY-SPX-ULTRA",
-  "description": "PRIMACY SPX ULTRA - Premium Multi-Session WhatsApp Bot",
+  "name": "prince-ultra",
+  "description": "𝐏𝐑𝐈𝐍𝐂𝐄 𝐔𝐋𝐓𝐑𝐀 - Premium Multi-Session WhatsApp Bot",
   "keywords": [
     "whatsapp",
     "bot",
@@ -8,11 +8,11 @@
     "primacy",
     "multi-session"
   ],
-  "repository": "https://github.com/Karl-tech665/PRIMACY-SPX-ULTRA",
-  "logo": "https://raw.githubusercontent.com/Karl-tech665/PRIMACY-SPX-ULTRA/main/assets/menu.jpg",
+  "repository": "https://github.com/majidishaweji602-a11y/PRIMACY-SPX-ULTRA",
+  "logo": "https://raw.githubusercontent.com/majidishaweji602-a11y/PRIMACY-SPX-ULTRA/main/assets/menu.jpg",
   "env": {
     "SESSION_ID": {
-      "description": "PRIMACY SPX ULTRA session ID (PRIMACY-SPX:~...) - get yours on the pairing page.",
+      "description": "PRIMACY SPX ULTRA session ID (PRINCE-ULTRA:~...) - get yours on the pairing page.",
       "value": "",
       "required": true
     },
