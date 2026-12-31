@@ -37,9 +37,9 @@ const HIDDEN = new Set([
     "shota"
 ]);
 
-// SPX (proxy, baileys, bancheck) comes first, then the original categories.
+// PRINCE ULTRA (proxy, baileys, bancheck) comes first, then the original categories.
 const SECTIONS = [
-    ["SPX", "🐙", "🐙SPX🐙"],
+    ["SPX", "🐙", "👑PRINCE👑"],
     ["MAIN", "🏠", "MAIN"],
     ["DOWNLOADER", "📥", "DOWNLOADER"],
     ["AI", "🤖", "AI"],
@@ -402,7 +402,7 @@ function findSection(value, order) {
 }
 
 function cleanBotName() {
-    return String(config.BOT_NAME || "PRIMACY SPX")
+    return String(config.BOT_NAME || "𝐏𝐑𝐈𝐍𝐂𝐄 𝐔𝐋𝐓𝐑𝐀")
         .replace(/[🔱⚜️]/gu, "")
         .replace(/_/g, " ")
         .replace(/\s+/g, " ")
@@ -615,7 +615,7 @@ const menuCommand = {
                 return;
             } catch (error) {
                 console.error(
-                    "[PRIMACY] Menu buttons failed, sending style 2 instead:",
+                    "[PRINCE ULTRA] Menu buttons failed, sending style 2 instead:",
                     error.message
                 );
             }
@@ -629,7 +629,7 @@ const menuCommand = {
             }, { quoted: card });
         } catch (error) {
             console.error(
-                "[PRIMACY] Menu image send failed:",
+                "[PRINCE ULTRA] Menu image send failed:",
                 error.message
             );
 
