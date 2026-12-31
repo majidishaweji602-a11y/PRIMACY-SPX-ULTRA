@@ -16,7 +16,7 @@ const config = {
     version: baseConfig.VERSION || "2.1.0",
 
     timezone: process.env.TIMEZONE || "UTC",
-    sessionName: process.env.SESSION_NAME || "PRIMACY-SPX-ULTRA",
+    sessionName: process.env.SESSION_NAME || "PRINCE-ULTRA",
     newsletterJid: process.env.NEWSLETTER_JID || "",
 
     maxWarnings: Number(process.env.MAX_WARNINGS || 3),
