@@ -15,7 +15,7 @@ const DEPLOY_URL = process.env.DEPLOY_URL || "";
 const PAIR_SITE_URL =
     process.env.PAIR_SITE_URL || "https://primacy-spx-ultra.onrender.com";
 
-const FOOTER_TEXT = "⚜️ PRIMACY SPX ⚜️";
+const FOOTER_TEXT = "⚜️ 𝐏𝐑𝐈𝐍𝐂𝐄 𝐔𝐋𝐓𝐑𝐀 ⚜️";
 
 function urlButton(label, url) {
     return {
@@ -29,7 +29,7 @@ function urlButton(label, url) {
 
 function buildCard({ stars, forks, size }) {
     return [
-        "┌─〔 PRIMACY SPX REPO 〕",
+        "┌─〔 PRINCE ULTRA REPO 〕",
         "│",
         `│ ✧ *Name* : ${config.GITHUB_REPO}`,
         `│ ✧ *Owner* : ${config.GITHUB_USER}`,
