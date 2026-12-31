@@ -12,11 +12,11 @@
 
 <br><br>
 
-<a href="https://github.com/Karl-tech665/𝐏𝐑𝐈𝐍𝐂𝐄-𝐔𝐋𝐓𝐑𝐀">
-  <img src="https://img.shields.io/github/stars/Karl-tech665/𝐏𝐑𝐈𝐍𝐂𝐄-𝐔𝐋𝐓𝐑𝐀?style=for-the-badge&color=purple">
+<a href="https://github.com/majidishaweji602-a11y/PRIMACY-SPX-ULTRA">
+  <img src="https://img.shields.io/github/stars/Karl-tech665/PRIMACY-SPX-ULTRA?style=for-the-badge&color=purple">
 </a>
-<a href="https://github.com/Karl-tech665/𝐏𝐑𝐈𝐍𝐂𝐄-𝐔𝐋𝐓𝐑𝐀/fork">
-  <img src="https://img.shields.io/github/forks/Karl-tech665/𝐏𝐑𝐈𝐍𝐂𝐄-𝐔𝐋𝐓𝐑𝐀?style=for-the-badge&color=blue">
+<a href="https://github.com/majidishaweji602-a11y/PRIMACY-SPX-ULTRA/fork">
+  <img src="https://img.shields.io/github/forks/Karl-tech665/PRIMACY-SPX-ULTRA?style=for-the-badge&color=blue">
 </a>
 <img src="https://img.shields.io/badge/Commands-150%2B-brightgreen?style=for-the-badge">
 
@@ -28,17 +28,17 @@
 
 | Action | Link |
 |---|---|
-| Fork Repository | [![Fork Repo](https://img.shields.io/badge/-FORK_REPO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Karl-tech665/𝐏𝐑𝐈𝐍𝐂𝐄-𝐔𝐋𝐓𝐑𝐀/fork) |
-| Download ZIP | [![Download](https://img.shields.io/badge/-DOWNLOAD-2EA44F?style=for-the-badge&logo=files&logoColor=white)](https://github.com/Karl-tech665/𝐏𝐑𝐈𝐍𝐂𝐄-𝐔𝐋𝐓𝐑𝐀/archive/refs/heads/main.zip) |
+| Fork Repository | [![Fork Repo](https://img.shields.io/badge/-FORK_REPO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/majidishaweji602-a11y/PRIMACY-SPX-ULTRA/fork) |
+| Download ZIP | [![Download](https://img.shields.io/badge/-DOWNLOAD-2EA44F?style=for-the-badge&logo=files&logoColor=white)](https://github.com/majidishaweji602-a11y/PRIMACY-SPX-ULTRA/archive/refs/heads/main.zip) |
 
 ### 🌐 Deployment Options
 
 | Platform | Button |
 |---|---|
-| Render | [![Render](https://img.shields.io/badge/-RENDER-00979D?style=for-the-badge&logo=render&logoColor=white)](https://render.com/deploy?repo=https://github.com/Karl-tech665/𝐏𝐑𝐈𝐍𝐂𝐄-𝐔𝐋𝐓𝐑𝐀) |
-| Heroku | [![Heroku](https://img.shields.io/badge/-HEROKU-430098?style=for-the-badge&logo=heroku&logoColor=white)](https://heroku.com/deploy?template=https://github.com/Karl-tech665/𝐏𝐑𝐈𝐍𝐂𝐄-𝐔𝐋𝐓𝐑𝐀) |
-| Railway | [![Railway](https://img.shields.io/badge/-RAILWAY-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)](https://railway.app/new/template?template=https://github.com/Karl-tech665/𝐏𝐑𝐈𝐍𝐂𝐄-𝐔𝐋𝐓𝐑𝐀) |
-| Koyeb (Docker) | [![Koyeb](https://img.shields.io/badge/-KOYEB-121212?style=for-the-badge&logo=koyeb&logoColor=white)](https://app.koyeb.com/deploy?type=git&repository=github.com/Karl-tech665/𝐏𝐑𝐈𝐍𝐂𝐄-𝐔𝐋𝐓𝐑𝐀&branch=main) |
+| Render | [![Render](https://img.shields.io/badge/-RENDER-00979D?style=for-the-badge&logo=render&logoColor=white)](https://render.com/deploy?repo=https://github.com/majidishaweji602-a11y/PRIMACY-SPX-ULTRA) |
+| Heroku | [![Heroku](https://img.shields.io/badge/-HEROKU-430098?style=for-the-badge&logo=heroku&logoColor=white)](https://heroku.com/deploy?template=https://github.com/majidishaweji602-a11y/PRIMACY-SPX-ULTRA) |
+| Railway | [![Railway](https://img.shields.io/badge/-RAILWAY-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)](https://railway.app/new/template?template=https://github.com/majidishaweji602-a11y/PRIMACY-SPX-ULTRA) |
+| Koyeb (Docker) | [![Koyeb](https://img.shields.io/badge/-KOYEB-121212?style=for-the-badge&logo=koyeb&logoColor=white)](https://app.koyeb.com/deploy?type=git&repository=github.com/Karl-tech665/PRIMACY-SPX-ULTRA&branch=main) |
 
 > ⚠️ Heroku's free tier and classic one-click deploy button have been unreliable for some apps since Heroku's pricing changes — confirm it still works before relying on it.
 
